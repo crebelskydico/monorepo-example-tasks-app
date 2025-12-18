@@ -30,7 +30,7 @@
     "@tasks-app/eslint-config": "workspace:^",
     "drizzle-orm": "^0.38.2",
     "drizzle-zod": "^0.6.0",
-    "hono": "^4.6.13",
+    "hono": "^4.10.3",
     "nodemailer": "^6.9.16",
     "stoker": "^1.4.2",
     "worker-mailer": "^1.0.1",

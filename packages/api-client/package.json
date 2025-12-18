@@ -13,7 +13,7 @@
     "@tasks-app/api": "workspace:^",
     "@tasks-app/eslint-config": "workspace:^",
     "@types/node": "^22.10.2",
-    "hono": "^4.6.13"
+    "hono": "^4.10.3"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20241205.0",
